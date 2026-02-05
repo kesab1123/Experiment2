@@ -1,0 +1,17 @@
+/* Full height setup */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+/* App layout */
+.app-wrapper {
+  min-height: 100vh;          /* full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content expands, footer stays at bottom */
+.app-content {
+  flex: 1;
+}
